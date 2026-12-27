@@ -21,8 +21,8 @@ Source: KoG (King of Gores), Axiom, 0XF, EGO (Eternal Gores)
 
 ## Stats
 
-- Total maps: `1311`
-- Extreme: `149`
+- Total maps: `1312`
+- Extreme: `150`
 - Insane: `307`
 - Hard: `344`
 - Main: `353`
