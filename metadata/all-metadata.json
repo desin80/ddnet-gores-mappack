@@ -9168,5 +9168,12 @@
         "stars": 4,
         "points": 27,
         "author": "Harukaze"
+    },
+    {
+        "name": "signal",
+        "difficulty": "Main",
+        "stars": 3,
+        "points": 20,
+        "author": "Doom"
     }
 ]
