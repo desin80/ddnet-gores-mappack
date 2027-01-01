@@ -1,10 +1,10 @@
 {
-    "total_maps": 1313,
+    "total_maps": 1312,
     "by_difficulty": {
         "Main": 353,
         "Hard": 344,
         "Insane": 307,
-        "Extreme": 151,
+        "Extreme": 150,
         "Easy": 39,
         "Solo": 53,
         "Mod": 54,
