@@ -1,5 +1,5 @@
 {
-    "total_maps": 1318,
+    "total_maps": 1319,
     "by_difficulty": {
         "Main": 354,
         "Hard": 345,
@@ -7,7 +7,7 @@
         "Extreme": 153,
         "Easy": 39,
         "Solo": 53,
-        "Mod": 54,
+        "Mod": 55,
         "Training": 6,
         "JET": 6
     }
