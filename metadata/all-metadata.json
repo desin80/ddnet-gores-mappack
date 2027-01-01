@@ -9217,5 +9217,12 @@
         "stars": 1,
         "points": 11,
         "author": "веселуhа"
+    },
+    {
+        "name": "Crown_Chase",
+        "difficulty": "Insane",
+        "stars": 3,
+        "points": 42,
+        "author": "Garfull"
     }
 ]
