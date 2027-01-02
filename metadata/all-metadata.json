@@ -9238,5 +9238,12 @@
         "stars": 3,
         "points": 127,
         "author": "Mixi & Friends"
+    },
+    {
+        "name": "Tuxmas",
+        "difficulty": "Hard",
+        "stars": 2,
+        "points": 18,
+        "author": "tux"
     }
 ]
