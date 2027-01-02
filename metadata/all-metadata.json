@@ -9245,5 +9245,12 @@
         "stars": 2,
         "points": 18,
         "author": "tux"
+    },
+    {
+        "name": "Pac-Man",
+        "difficulty": "Mod",
+        "stars": 0,
+        "points": 1,
+        "author": "Waschlappen"
     }
 ]
